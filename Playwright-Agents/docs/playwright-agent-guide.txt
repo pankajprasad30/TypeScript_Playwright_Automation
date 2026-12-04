@@ -112,3 +112,7 @@ Prompt : Write a comprehensive test plan that includes all possible
 ------------------------------------
 Agent : Healer
 Prompt : Run the cart tests and fix any failures.
+
+------------------------------------
+// integrate allure report in existing framework
+Upload the report in the existing framework and execute all the test cases. 
