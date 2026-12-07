@@ -1,0 +1,11 @@
+Notes:
+
+Initial setup:
+1. Download Node JS and install it.(Select latest-> LTS version)
+  -> After installation check in command prompt -> Node version -> node -v / node --version
+  -> By default we will get (node package manager) -> check -> npm -v / npm --version
+  -> To install TypeScript compiler-> run command in command prompt-> install -g typescript
+  -> Set environment variable if required. (In new version it's not required)
+2. Now download and install VS Code editor.
+3. Create new folder in any location and give name to it.
+4. Open the created folder in VS Code.
